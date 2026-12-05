@@ -71,7 +71,7 @@ export function SettingsDialog({ open, onClose, install, onInstall, device }: Pr
   };
 
   const systemOn = settings.systemAlerts && device.permission === "granted";
-  //
+
   return (
     <Modal open={open} onClose={onClose} label={t("settingsTitle")} variant="center">
       <div className="panel panel--scroll">
