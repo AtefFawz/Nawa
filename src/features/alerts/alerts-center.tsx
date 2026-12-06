@@ -26,7 +26,7 @@ export function AlertsCenter({ open, onClose, onOpenTask }: Props) {
   const show = useToast();
   return (
     <Modal open={open} onClose={onClose} label={t("alertsTitle")} variant="drawer">
-      <div className="alerts" dir={language === "ar" ? "rtl" : "ltr"}>
+      <div className="alerts">
         <header className="detail__header">
           <h2 className="detail__heading">
             <Bell className="inline-icon" aria-hidden="true" /> {t("alertsTitle")}
