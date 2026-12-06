@@ -17,7 +17,7 @@ interface Props {
 
 /** The notification centre: every reminder that fired, with one-tap open, snooze and dismiss. */
 export function AlertsCenter({ open, onClose, onOpenTask }: Props) {
-  const { t, locale, language } = useI18n();
+  const { t, locale } = useI18n();
   const { now } = useClock();
   const { items, unread, store } = useAlerts();
   const tasks = useData((d) => d.tasks);
